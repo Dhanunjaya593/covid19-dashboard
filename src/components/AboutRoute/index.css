@@ -1,0 +1,41 @@
+.about-container {
+  min-height: 100vh;
+  background-color: #161625;
+  padding: 24px;
+  color: #ffffff;
+}
+
+.about-heading {
+  font-size: 32px;
+  margin-bottom: 24px;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+}
+
+/* FAQ LIST */
+.faqs-list {
+  list-style: none;
+  padding: 0;
+}
+
+.faq-item {
+  background-color: #1e1e30;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.question {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.answer {
+  font-size: 14px;
+  color: #94a3b8;
+}
